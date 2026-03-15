@@ -1,0 +1,26 @@
+====== RESTAURANT RECEIPT ======
+Time: 2026-03-07T08:41:21.797233700
+
+Rice + Beef........R75
+Cupcakes...........R35
+Fanta..............R15.0
+
+Total: R125.0
+Tendered: R200.00
+Change: R75.0
+===============================
+
+
+
+====== RESTAURANT RECEIPT ======
+Time: 2026-03-09T06:59:21.933221500
+
+Rice + Chicken.....R65
+Cupcakes...........R35
+Water..............R10.0
+
+Total: R110.0
+Tendered: R200
+Change: R90.0
+===============================
+

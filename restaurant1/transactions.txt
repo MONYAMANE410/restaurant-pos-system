@@ -1,0 +1,437 @@
+Total: 80.0 Tendered: 600 Change: 520.0 Time: 2026-03-07T08:08:14.872222500
+Total: 85.0 Tendered: 100 Change: 15.0 Time: 2026-03-07T08:10:37.860460100
+Transaction Time: 2026-03-07T08:14:26.364311900
+Total: 87.0
+Tendered: 200.0
+Change: 113.0
+------------------------
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-09
+Time: 23:27:18
+
+Rice + Beef        R75
+Chocolate Cake     R40
+Ice Cream          R30
+Coke x2        R30
+
+TOTAL:             R175
+Tendered:          R200
+Change:            R25
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1001
+
+Cashier: User
+Date: 2026-03-09
+Time: 23:28:33
+
+Water x2        R20
+Fanta x1        R15
+
+TOTAL:             R35
+Tendered:          R50
+Change:            R15
+
+Payment: 
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1002
+
+Cashier: User
+Date: 2026-03-09
+Time: 23:36:30
+
+Rice + Chicken     R70
+Ice Cream          R30
+
+TOTAL:             R100
+Tendered:          R50
+Change:            R-50
+
+Payment: Mpesa
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-10
+Time: 00:06:58
+
+Rice + Beef        R75
+Ice Cream          R30
+Sprite x1        R15
+Coke x2        R30
+
+TOTAL:             R150
+Tendered:          R200
+Change:            R50
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-10
+Time: 09:43:25
+
+Rice + Chicken     R70
+Chocolate Cake     R40
+Sprite x1        R15
+
+TOTAL:             R125
+Tendered:          R200
+Change:            R75
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-10
+Time: 10:13:04
+
+Rice + Chicken     R70
+Chocolate Cake     R40
+Fanta x1        R15
+
+TOTAL:             R125
+Tendered:          R200
+Change:            R75
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-10
+Time: 11:05:38
+
+Rice + Chicken     R70
+Chocolate Cake     R40
+Coke x1        R15
+Fanta x1        R15
+
+TOTAL:             R140
+Tendered:          R200
+Change:            R60
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-10
+Time: 11:05:38
+
+Rice + Chicken     R70
+Chocolate Cake     R40
+Coke x1        R15
+Fanta x1        R15
+
+TOTAL:             R140
+Tendered:          R200
+Change:            R60
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+Tendered:          R200
+Change:            R60
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-10
+Time: 12:44:07
+
+Rice + Beef        R75
+Ice Cream          R30
+Coke x1        R15
+
+TOTAL:             R120
+Tendered:          R200
+Change:            R80
+
+Payment: 
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1001
+
+Cashier: User
+Date: 2026-03-10
+Time: 12:47:48
+
+Ice Cream          R30
+
+TOTAL:             R30
+Tendered:          R50
+Change:            R20
+
+Payment: 
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-10
+Time: 14:13:37
+
+Rice + Beef        R75
+Chocolate Cake     R40
+Ice Cream          R30
+Fruit Salad        R25
+Fanta x1        R15
+
+TOTAL:             R185
+Tendered:          R200
+Change:            R15
+
+Payment: 
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-11
+Time: 09:14:52
+
+Pap + Beef         R65
+Ice Cream          R30
+Fanta x1        R15
+
+TOTAL:             R110
+Tendered:          R200
+Change:            R90
+
+Payment: Ecocash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-11
+Time: 09:24:13
+
+Rice + Beef        R75
+Ice Cream          R30
+Fanta x1        R15
+
+TOTAL:             R120
+Tendered:          R200
+Change:            R80
+
+Payment: 
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-13
+Time: 09:30:30
+
+Rice + Chicken     R70
+Chocolate Cake     R40
+
+TOTAL:             R110
+Tendered:          R300
+Change:            R190
+
+Payment: 
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-13
+Time: 16:06:31
+
+Rice + Beef        R75
+Chocolate Cake     R40
+Coke x1        R15
+
+TOTAL:             R130
+Tendered:          R300
+Change:            R170
+
+Payment: Mpesa
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-13
+Time: 20:15:57
+
+Rice + Beef        R75
+Chocolate Cake     R40
+Ice Cream          R30
+Water x1        R10
+Fanta x2        R30
+
+TOTAL:             R185
+Tendered:          R200
+Change:            R15
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-13
+Time: 20:25:25
+
+Rice + Beef        R75
+Chocolate Cake     R40
+Ice Cream          R30
+Water x1        R10
+Sprite x2        R30
+
+TOTAL:             R185
+Tendered:          R200
+Change:            R15
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+
+--------------------------------
+        KASI RESTAURANT
+--------------------------------
+Order #: 1000
+
+Cashier: User
+Date: 2026-03-13
+Time: 20:55:50
+
+Rice + Beef        R75
+Pap + Beef         R65
+Ice Cream          R30
+Water x1        R10
+Fanta x2        R30
+
+TOTAL:             R210
+Tendered:          R300
+Change:            R90
+
+Payment: Cash
+
+Thank you for purchasing
+at KASI Restaurant!
+--------------------------------
+

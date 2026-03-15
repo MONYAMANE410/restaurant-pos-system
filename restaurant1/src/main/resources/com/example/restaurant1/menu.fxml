@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane prefHeight="650" prefWidth="900" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.restaurant1.MenuController">
+
+    <children>
+
+        <!-- BACKGROUND IMAGE -->
+        <ImageView fx:id="logoImage" fitHeight="650" fitWidth="900" preserveRatio="false">
+            <image>
+                <Image url="@resbcg.jpg" />
+            </image>
+        </ImageView>
+
+        <!-- TITLE -->
+        <Label layoutX="167.0" layoutY="32.0" prefHeight="38.0" prefWidth="356.0" style="-fx-font-size:26px; -fx-font-weight:bold; -fx-text-fill:white;" text="KASI RESTAURANT POS" />
+
+        <!-- CASHIER -->
+        <Label layoutX="50" layoutY="70" style="-fx-font-size:16px; -fx-text-fill:white;" text="Cashier:" />
+
+        <Label fx:id="lblCashier" layoutX="120" layoutY="70" style="-fx-font-size:16px; -fx-text-fill:white;" text="User" />
+
+        <!-- ================= DINNER ================= -->
+
+        <TitledPane layoutX="40" layoutY="110" prefHeight="150" prefWidth="230" style="-fx-background-color: rgba(0,0,0,0.5); -fx-text-fill: black;" text="DINNER">
+
+            <content>
+                <AnchorPane style="-fx-background-color: transparent;">
+                    <children>
+
+                        <CheckBox fx:id="chkBeefRice" layoutX="20" layoutY="20" text="Rice + Beef (R75)" textFill="#140101">
+                     <font>
+                        <Font name="System Bold Italic" size="17.0" />
+                     </font></CheckBox>
+
+                        <CheckBox fx:id="chkChickenRice" layoutX="20" layoutY="50" text="Rice + Chicken (R70)" textFill="#280202">
+                     <font>
+                        <Font name="System Bold Italic" size="17.0" />
+                     </font></CheckBox>
+
+                        <CheckBox fx:id="chkPapBeef" layoutX="20" layoutY="80" text="Pap + Beef (R65)" textFill="#2f0202">
+                     <font>
+                        <Font name="Arial Bold Italic" size="17.0" />
+                     </font></CheckBox>
+
+                    </children>
+                </AnchorPane>
+            </content>
+
+        </TitledPane>
+
+        <!-- ================= DESSERT ================= -->
+
+        <TitledPane layoutX="40" layoutY="280" prefHeight="150" prefWidth="230" style="-fx-background-color: rgba(0,0,0,0.5); -fx-text-fill:black;" text="DESSERT">
+
+            <content>
+                <AnchorPane style="-fx-background-color: transparent;">
+                    <children>
+
+                        <RadioButton fx:id="rbCake" layoutX="20" layoutY="20" text="Chocolate Cake (R40)" textFill="#1d0202">
+                     <font>
+                        <Font name="System Bold Italic" size="17.0" />
+                     </font></RadioButton>
+
+                        <RadioButton fx:id="rbIceCream" layoutX="20" layoutY="50" text="Ice Cream (R30)" textFill="#1f1d1d">
+                     <font>
+                        <Font name="System Bold Italic" size="17.0" />
+                     </font></RadioButton>
+
+                        <RadioButton fx:id="rbFruit" layoutX="20" layoutY="80" text="Fruit Salad (R25)" textFill="#1d0202">
+                     <font>
+                        <Font name="System Bold Italic" size="17.0" />
+                     </font></RadioButton>
+
+                    </children>
+                </AnchorPane>
+            </content>
+
+        </TitledPane>
+
+        <!-- ================= DRINKS ================= -->
+
+        <TitledPane layoutX="300" layoutY="110" prefHeight="120" prefWidth="230" style="-fx-background-color: rgba(0,0,0,0.5); -fx-text-fill:black;" text="DRINKS" textFill="#070606">
+
+            <content>
+                <AnchorPane style="-fx-background-color: transparent;">
+                    <children>
+
+                        <Label layoutX="20" layoutY="20" text="Select Drink" textFill="#120101" />
+
+                        <MenuButton fx:id="menuDrinks" layoutX="110" layoutY="15" text="Choose">
+
+                            <items>
+                                <MenuItem onAction="#addCoke" text="Coke (R15)" />
+                                <MenuItem onAction="#addFanta" text="Fanta (R15)" />
+                                <MenuItem onAction="#addSprite" text="Sprite (R15)" />
+                                <MenuItem onAction="#addWater" text="Water (R10)" />
+                                <MenuItem onAction="#addJuice" text="Orange Juice (R18)" />
+                                <MenuItem onAction="#addWine" text="Wine (R40)" />
+                            </items>
+
+                        </MenuButton>
+
+                    </children>
+                </AnchorPane>
+            </content>
+         <font>
+            <Font size="15.0" />
+         </font>
+
+        </TitledPane>
+
+        <!-- TOTAL -->
+        <Label layoutX="300" layoutY="260" style="-fx-font-size:18px; -fx-text-fill:white;" text="TOTAL:" />
+
+        <Label fx:id="lblTotal" layoutX="370" layoutY="260" style="-fx-font-size:18px; -fx-text-fill:white;" text="R0" />
+
+        <!-- TENDERED -->
+        <Label layoutX="300" layoutY="300" style="-fx-text-fill:white;" text="Tendered:" />
+
+        <TextField fx:id="txtTendered" layoutX="370" layoutY="295" prefWidth="120" />
+
+        <!-- CHANGE -->
+        <Label layoutX="300" layoutY="340" style="-fx-text-fill:white;" text="Change:" />
+
+        <TextField fx:id="txtChange" editable="false" layoutX="370" layoutY="335" prefWidth="120" />
+
+        <!-- PAYMENT -->
+        <Label layoutX="300" layoutY="390" style="-fx-font-size:16px; -fx-text-fill:white;" text="Payment Method" />
+
+        <RadioButton fx:id="rbCash" layoutX="300" layoutY="420" text="Cash" textFill="white" />
+
+        <RadioButton fx:id="rbMpesa" layoutX="300" layoutY="450" text="Mpesa" textFill="white" />
+
+        <RadioButton fx:id="rbEcocash" layoutX="300" layoutY="480" text="Ecocash" textFill="white" />
+
+        <RadioButton fx:id="rbCard" layoutX="300" layoutY="510" text="Card" textFill="white" />
+
+        <!-- RECEIPT -->
+        <Label layoutX="550" layoutY="120" style="-fx-font-size:18px; -fx-font-weight:bold; -fx-text-fill:white;" text="Receipt Preview" />
+
+        <TextArea fx:id="txtReceipt" layoutX="550" layoutY="150" prefHeight="350" prefWidth="300" />
+
+        <!-- BUTTONS -->
+
+        <Button layoutX="100" layoutY="540" onAction="#calculateChange" prefWidth="120" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold;" text="🧮 Calculate" />
+        <Button layoutX="250" layoutY="540" onAction="#resetOrder" prefWidth="100" style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-weight: bold;" text="🔄 Reset" />
+
+        <Button layoutX="370" layoutY="540" onAction="#purchaseOrder" prefWidth="120" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;" text="🛒 Purchase" />
+
+        <Button layoutX="520" layoutY="540" onAction="#exitSystem" prefWidth="100" style="-fx-background-color: #F44336; -fx-text-fill: white; -fx-font-weight: bold;" text="❌ Exit" />
+      <ImageView fitHeight="46.0" fitWidth="43.0" layoutX="473.0" layoutY="30.0">
+         <image>
+            <Image url="@Logo1.jpg" />
+         </image>
+      </ImageView>
+
+    </children>
+
+</Pane>
